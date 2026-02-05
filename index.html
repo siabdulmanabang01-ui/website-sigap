@@ -1,106 +1,119 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menu Utama - Kalkulator Medis</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Poppins', sans-serif;
-      background: linear-gradient(135deg, #dbeafe, #eff6ff);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      text-align: center;
-      color: #003366;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intro Luka Bakar</title>
 
-    .container {
-      background-color: white;
-      padding: 40px;
-      border-radius: 16px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-      width: 90%;
-      max-width: 500px;
-      animation: fadeIn 1s ease;
-    }
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#dbeafe,#eff6ff);
+  padding:20px;
+  color:#003366;
+}
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(30px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+.container{
+  max-width:900px;
+  margin:auto;
+}
 
-    h1 {
-      color: #0056b3;
-      margin-bottom: 30px;
-    }
+h1{
+  text-align:center;
+  color:#0056b3;
+  margin-bottom:30px;
+}
 
-    button {
-      width: 100%;
-      padding: 15px;
-      margin: 12px 0;
-      font-size: 16px;
-      font-weight: bold;
-      border: none;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      color: white;
-    }
+/* ====== TABLE STYLE ====== */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:30px;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
 
-    button:hover {
-      transform: scale(1.05);
-    }
+th,td{
+  padding:14px;
+  text-align:left;
+}
 
-    .dewasa {
-      background-color: #007bff;
-    }
-    .dewasa:hover {
-      background-color: #0056b3;
-    }
+th{
+  color:white;
+  font-size:18px;
+}
 
-    .anak {
-      background-color: #28a745;
-    }
-    .anak:hover {
-      background-color: #1e7e34;
-    }
+/* warna tabel */
+.dewasa th{background:#007bff;}
+.anak th{background:#28a745;}
+.syok th{background:#ff5733;}
 
-    .syok {
-      background-color: #ff5733;
-    }
-    .syok:hover {
-      background-color: #cc4628;
-    }
+.dewasa td{background:#eaf4ff;}
+.anak td{background:#e9f9ee;}
+.syok td{background:#ffe9e3;}
 
-    footer {
-      margin-top: 25px;
-      font-size: 13px;
-      color: #666;
-    }
+.startBtn{
+  display:block;
+  margin:40px auto;
+  padding:18px 40px;
+  font-size:18px;
+  font-weight:bold;
+  border:none;
+  border-radius:12px;
+  background:#0056b3;
+  color:white;
+  cursor:pointer;
+  transition:.3s;
+}
 
-  </style>
+.startBtn:hover{
+  transform:scale(1.08);
+  background:#003f82;
+}
+
+</style>
 </head>
+
 <body>
-  <div class="container">
-    <h1>🔥 Menu Utama Kalkulator Medis</h1>
-    <p>Pilih jenis perhitungan yang ingin kamu gunakan:</p>
+<div class="container">
 
-    <button class="dewasa" onclick="location.href='dewasa.html'">
-      🔥 Kalkulator Luka Bakar Dewasa
-    </button>
+<h1>🔥 SIGAP </h1>
 
-    <button class="anak" onclick="location.href='anak.html'">
-      🧒 Kalkulator Luka Bakar Anak
-    </button>
+<h1> (SISTEM IDENTIFIKASI GAWAT DAN ANALIIS PASIEN LUKA BAKAR) </h1>
 
-    <button class="syok" onclick="location.href='syok.html'">
-      💧 Perhitungan Risiko Syok
-    </button>
+<!-- TABEL 1 -->
+<table class="dewasa">
+<tr><th colspan="2">Luka Bakar Dewasa</th></tr>
+<tr><td>Metode Penilaian</td><td>Rule of Nine</td></tr>
+<tr><td>Kebutuhan Cairan</td><td>Rumus Parkland: 4 ml x BB x %TBSA</td></tr>
+<tr><td>Distribusi Cairan</td><td>50% 8 jam pertama, 50% 16 jam berikutnya</td></tr>
+<tr><td>Risiko</td><td>Dehidrasi, gagal organ, syok hipovolemik</td></tr>
+</table>
 
-    <footer>© 2025 Kalkulator Medis - Kep Gadar Poltekkes Kemenkes Makassar </footer>
-  </div>
+<!-- TABEL 2 -->
+<table class="anak">
+<tr><th colspan="2">Luka Bakar Anak</th></tr>
+<tr><td>Metode Penilaian</td><td>Lund & Browder Chart</td></tr>
+<tr><td>Kebutuhan Cairan</td><td>Rumus Parkland + cairan maintenance</td></tr>
+<tr><td>Risiko</td><td>Kehilangan cairan lebih cepat</td></tr>
+<tr><td>Monitoring</td><td>Urine output & tanda vital wajib dipantau</td></tr>
+</table>
+
+<!-- TABEL 3 -->
+<table class="syok">
+<tr><th colspan="2">Risiko Syok Hipovolemik</th></tr>
+<tr><td>Penyebab</td><td>Kehilangan cairan masif akibat luka bakar</td></tr>
+<tr><td>Tanda Awal</td><td>Takikardia, hipotensi, kulit pucat dingin</td></tr>
+<tr><td>Komplikasi</td><td>Gagal organ & kematian</td></tr>
+<tr><td>Pencegahan</td><td>Resusitasi cairan cepat dan tepat</td></tr>
+</table>
+
+<button class="startBtn" onclick="location.href='menu.html'">
+START ▶ Masuk Menu Kalkulator
+</button>
+
+</div>
 </body>
 </html>
